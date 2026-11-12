@@ -1,0 +1,11 @@
+version={4,0,1}
+
+function remote_supported_control_surfaces()
+	local surfaces =		{
+			{ manufacturer="Vestax", model="VCM-600",
+				source="Vestax VCM-600.lua", picture="Vestax VCM-600.png", 
+				in_ports={{description="In Port"}}, out_ports={{description="Out Port", optional=true}},
+				has_keyboard=true,
+				setup_info_text="" },
+		}	return surfaces
+end

@@ -1,0 +1,1440 @@
+Propellerhead Remote Mapping File
+File Format Version	1.0.0
+Control Surface Manufacturer	Vestax
+Control Surface Model	VCM-600
+Map Version	4.4.5
+
+
+Scope	Propellerheads	Reason Master Section
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+Define Group	Channels	CH1	CH2	CH3	CH4	CH5	CH6	CH7	CH8	CH9	CH10	CH11	CH12	CH1 COMP	CH2 COMP	CH3 COMP	CH4 COMP	CH5 COMP	CH6 COMP	CH7 COMP	CH8 COMP	CH9 COMP	CH10 COMP	CH11 COMP	CH12 COMP
+
+//GROUP SELECT
+
+Map	Track 1		Channels=CH1
+Map	Track 2		Channels=CH2
+Map	Track 3		Channels=CH3
+Map	Track 4		Channels=CH4
+Map	Track 5		Channels=CH5
+Map	Track 6		Channels=CH6
+Map	Track 7		Channels=CH7
+Map	Track 8		Channels=CH8
+Map	Track 9		Channels=CH9
+Map	Track 10		Channels=CH10
+Map	Track 11		Channels=CH11
+Map	Track 12		Channels=CH12
+
+Map	Clip 1		Channels=CH1 COMP
+Map	Clip 2		Channels=CH2 COMP
+Map	Clip 3		Channels=CH3 COMP
+Map	Clip 4		Channels=CH4 COMP
+Map	Clip 5		Channels=CH5 COMP
+Map	Clip 6		Channels=CH6 COMP
+Map	Clip 7		Channels=CH7 COMP
+Map	Clip 8		Channels=CH8 COMP
+Map	Clip 9		Channels=CH9 COMP
+Map	Clip 10		Channels=CH10 COMP
+Map	Clip 11		Channels=CH10 COMP
+Map	Clip 12		Channels=CH12 COMP
+
+
+
+//Channel 1 Comp
+
+Map	Mute 1		Channel 1 Comp On			CH1 COMP
+Map	Mute 2		Channel 2 Comp On			CH1 COMP
+Map	Mute 3		Channel 3 Comp On			CH1 COMP
+Map	Mute 4		Channel 4 Comp On			CH1 COMP
+Map	Mute 5		Channel 5 Comp On			CH1 COMP
+Map	Mute 6		Channel 6 Comp On			CH1 COMP
+Map	Mute 7		Channel 7 Comp On			CH1 COMP
+Map	Mute 8		Channel 8 Comp On			CH1 COMP
+Map	Mute 9		Channel 9 Comp On			CH1 COMP
+Map	Mute 10		Channel 10 Comp On			CH1 COMP
+Map	Mute 11		Channel 11 Comp On			CH1 COMP
+Map	Mute 12		Channel 12 Comp On			CH1 COMP
+
+Map	Knob 1		Channel 1 G Range			CH1 COMP
+Map	Knob 2		Channel 1 G Threshold			CH1 COMP
+Map	Knob 3		Channel 1 G Hold			CH1 COMP
+Map	Knob 4		Channel 1 G Release			CH1 COMP
+Map	Knob 5		Channel 1 C Ratio			CH1 COMP
+Map	Knob 6		Channel 1 C Threshold			CH1 COMP
+Map	Knob 7		Channel 1 C Release			CH1 COMP
+Map	Knob 8		Channel 1 Input Gain			CH1 COMP
+
+Map	Button 1		Channel 1 C Peak			CH1 COMP
+Map	Button 2		Channel 1 C Fast Atk			CH1 COMP
+Map	Button 3		Channel 1 Filters Dyn S/C			CH1 COMP
+Map	Button 4		Channel 1 Key On			CH1 COMP
+
+Map	Button 5		Gate On			CH1 COMP
+Map	Button 6		Channel 1 G Fast Atk			CH1 COMP
+Map	Button 7		Channel 1 Expander			CH1 COMP
+// Map	Button 8		Channel 1 UNMAPPED			CH1 COMP
+
+Map	Return A Pan		Channel 1 Rotary 1			CH1 COMP
+Map	Return B Pan		Channel 1 Rotary 2			CH1 COMP
+Map	Master Cue		Channel 1 Rotary 3			CH1 COMP
+Map	Master Pan		Channel 1 Rotary 4			CH1 COMP
+
+Map	Return A Mute		Channel 1 Button 1			CH1 COMP
+Map	Return B Mute		Channel 1 Button 2			CH1 COMP
+Map	Master Button 1		Channel 1 Button 3			CH1 COMP
+Map	Master Button 2		Channel 1 Button 4			CH1 COMP
+
+Map	Tempo Nudge Forward		Channel 1 Select Next Insert FX Patch			CH1 COMP
+Map	Tempo Nudge Brake		Channel 1 Select Prev Insert FX Patch			CH1 COMP
+
+
+//Channel 2 Comp
+
+Map	Mute 1		Channel 1 Comp On			CH2 COMP
+Map	Mute 2		Channel 2 Comp On			CH2 COMP
+Map	Mute 3		Channel 3 Comp On			CH2 COMP
+Map	Mute 4		Channel 4 Comp On			CH2 COMP
+Map	Mute 5		Channel 5 Comp On			CH2 COMP
+Map	Mute 6		Channel 6 Comp On			CH2 COMP
+Map	Mute 7		Channel 7 Comp On			CH2 COMP
+Map	Mute 8		Channel 8 Comp On			CH2 COMP
+Map	Mute 9		Channel 9 Comp On			CH2 COMP
+Map	Mute 10		Channel 10 Comp On			CH2 COMP
+Map	Mute 11		Channel 11 Comp On			CH2 COMP
+Map	Mute 12		Channel 12 Comp On			CH2 COMP
+
+Map	Knob 1		Channel 2 G Range			CH2 COMP
+Map	Knob 2		Channel 2 G Threshold			CH2 COMP
+Map	Knob 3		Channel 2 G Hold			CH2 COMP
+Map	Knob 4		Channel 2 G Release			CH2 COMP
+Map	Knob 5		Channel 2 C Ratio			CH2 COMP
+Map	Knob 6		Channel 2 C Threshold			CH2 COMP
+Map	Knob 7		Channel 2 C Release			CH2 COMP
+Map	Knob 8		Channel 2 Input Gain			CH2 COMP
+
+Map	Button 1		Channel 2 C Peak			CH2 COMP
+Map	Button 2		Channel 2 C Fast Atk			CH2 COMP
+Map	Button 3		Channel 2 Filters Dyn S/C			CH2 COMP
+Map	Button 4		Channel 2 Key On			CH2 COMP
+
+Map	Button 5		Gate On			CH2 COMP
+Map	Button 6		Channel 2 G Fast Atk			CH2 COMP
+Map	Button 7		Channel 2 Expander			CH2 COMP
+// Map	Button 8		Channel 2 UNMAPPED			CH2 COMP
+
+Map	Return A Pan		Channel 2 Rotary 1			CH2 COMP
+Map	Return B Pan		Channel 2 Rotary 2			CH2 COMP
+Map	Master Cue		Channel 2 Rotary 3			CH2 COMP
+Map	Master Pan		Channel 2 Rotary 4			CH2 COMP
+
+Map	Return A Mute		Channel 2 Button 1			CH2 COMP
+Map	Return B Mute		Channel 2 Button 2			CH2 COMP
+Map	Master Button 1		Channel 2 Button 3			CH2 COMP
+Map	Master Button 2		Channel 2 Button 4			CH2 COMP
+
+Map	Tempo Nudge Forward		Channel 2 Select Next Insert FX Patch			CH2 COMP
+Map	Tempo Nudge Brake		Channel 2 Select Prev Insert FX Patch			CH2 COMP
+
+
+//Channel 3 Comp
+
+Map	Mute 1		Channel 1 Comp On			CH3 COMP
+Map	Mute 2		Channel 2 Comp On			CH3 COMP
+Map	Mute 3		Channel 3 Comp On			CH3 COMP
+Map	Mute 4		Channel 4 Comp On			CH3 COMP
+Map	Mute 5		Channel 5 Comp On			CH3 COMP
+Map	Mute 6		Channel 6 Comp On			CH3 COMP
+Map	Mute 7		Channel 7 Comp On			CH3 COMP
+Map	Mute 8		Channel 8 Comp On			CH3 COMP
+Map	Mute 9		Channel 9 Comp On			CH3 COMP
+Map	Mute 10		Channel 10 Comp On			CH3 COMP
+Map	Mute 11		Channel 11 Comp On			CH3 COMP
+Map	Mute 12		Channel 12 Comp On			CH3 COMP
+
+Map	Knob 1		Channel 3 G Range			CH3 COMP
+Map	Knob 2		Channel 3 G Threshold			CH3 COMP
+Map	Knob 3		Channel 3 G Hold			CH3 COMP
+Map	Knob 4		Channel 3 G Release			CH3 COMP
+Map	Knob 5		Channel 3 C Ratio			CH3 COMP
+Map	Knob 6		Channel 3 C Threshold			CH3 COMP
+Map	Knob 7		Channel 3 C Release			CH3 COMP
+Map	Knob 8		Channel 3 Input Gain			CH3 COMP
+
+Map	Button 1		Channel 3 C Peak			CH3 COMP
+Map	Button 2		Channel 3 C Fast Atk			CH3 COMP
+Map	Button 3		Channel 3 Filters Dyn S/C			CH3 COMP
+Map	Button 4		Channel 3 Key On			CH3 COMP
+
+Map	Button 5		Gate On			CH3 COMP
+Map	Button 6		Channel 3 G Fast Atk			CH3 COMP
+Map	Button 7		Channel 3 Expander			CH3 COMP
+// Map	Button 8		Channel 3 UNMAPPED			CH3 COMP
+
+Map	Return A Pan		Channel 3 Rotary 1			CH3 COMP
+Map	Return B Pan		Channel 3 Rotary 2			CH3 COMP
+Map	Master Cue		Channel 3 Rotary 3			CH3 COMP
+Map	Master Pan		Channel 3 Rotary 4			CH3 COMP
+
+Map	Return A Mute		Channel 3 Button 1			CH3 COMP
+Map	Return B Mute		Channel 3 Button 2			CH3 COMP
+Map	Master Button 1		Channel 3 Button 3			CH3 COMP
+Map	Master Button 2		Channel 3 Button 4			CH3 COMP
+
+Map	Tempo Nudge Forward		Channel 3 Select Next Insert FX Patch			CH3 COMP
+Map	Tempo Nudge Brake		Channel 3 Select Prev Insert FX Patch			CH3 COMP
+
+
+//Channel 4 Comp
+
+Map	Mute 1		Channel 1 Comp On			CH4 COMP
+Map	Mute 2		Channel 2 Comp On			CH4 COMP
+Map	Mute 3		Channel 3 Comp On			CH4 COMP
+Map	Mute 4		Channel 4 Comp On			CH4 COMP
+Map	Mute 5		Channel 5 Comp On			CH4 COMP
+Map	Mute 6		Channel 6 Comp On			CH4 COMP
+Map	Mute 7		Channel 7 Comp On			CH4 COMP
+Map	Mute 8		Channel 8 Comp On			CH4 COMP
+Map	Mute 9		Channel 9 Comp On			CH4 COMP
+Map	Mute 10		Channel 10 Comp On			CH4 COMP
+Map	Mute 11		Channel 11 Comp On			CH4 COMP
+Map	Mute 12		Channel 12 Comp On			CH4 COMP
+
+Map	Knob 1		Channel 4 G Range			CH4 COMP
+Map	Knob 2		Channel 4 G Threshold			CH4 COMP
+Map	Knob 3		Channel 4 G Hold			CH4 COMP
+Map	Knob 4		Channel 4 G Release			CH4 COMP
+Map	Knob 5		Channel 4 C Ratio			CH4 COMP
+Map	Knob 6		Channel 4 C Threshold			CH4 COMP
+Map	Knob 7		Channel 4 C Release			CH4 COMP
+Map	Knob 8		Channel 4 Input Gain			CH4 COMP
+
+Map	Button 1		Channel 4 C Peak			CH4 COMP
+Map	Button 2		Channel 4 C Fast Atk			CH4 COMP
+Map	Button 3		Channel 4 Filters Dyn S/C			CH4 COMP
+Map	Button 4		Channel 4 Key On			CH4 COMP
+
+Map	Button 5		Gate On			CH4 COMP
+Map	Button 6		Channel 4 G Fast Atk			CH4 COMP
+Map	Button 7		Channel 4 Expander			CH4 COMP
+// Map	Button 8		Channel 4 UNMAPPED			CH4 COMP
+
+Map	Return A Pan		Channel 4 Rotary 1			CH4 COMP
+Map	Return B Pan		Channel 4 Rotary 2			CH4 COMP
+Map	Master Cue		Channel 4 Rotary 3			CH4 COMP
+Map	Master Pan		Channel 4 Rotary 4			CH4 COMP
+
+Map	Return A Mute		Channel 4 Button 1			CH4 COMP
+Map	Return B Mute		Channel 4 Button 2			CH4 COMP
+Map	Master Button 1		Channel 4 Button 3			CH4 COMP
+Map	Master Button 2		Channel 4 Button 4			CH4 COMP
+
+Map	Tempo Nudge Forward		Channel 4 Select Next Insert FX Patch			CH4 COMP
+Map	Tempo Nudge Brake		Channel 4 Select Prev Insert FX Patch			CH4 COMP
+
+
+//Channel 5 Comp
+
+Map	Mute 1		Channel 1 Comp On			CH5 COMP
+Map	Mute 2		Channel 2 Comp On			CH5 COMP
+Map	Mute 3		Channel 3 Comp On			CH5 COMP
+Map	Mute 4		Channel 4 Comp On			CH5 COMP
+Map	Mute 5		Channel 5 Comp On			CH5 COMP
+Map	Mute 6		Channel 6 Comp On			CH5 COMP
+Map	Mute 7		Channel 7 Comp On			CH5 COMP
+Map	Mute 8		Channel 8 Comp On			CH5 COMP
+Map	Mute 9		Channel 9 Comp On			CH5 COMP
+Map	Mute 10		Channel 10 Comp On			CH5 COMP
+Map	Mute 11		Channel 11 Comp On			CH5 COMP
+Map	Mute 12		Channel 12 Comp On			CH5 COMP
+
+Map	Knob 1		Channel 5 G Range			CH5 COMP
+Map	Knob 2		Channel 5 G Threshold			CH5 COMP
+Map	Knob 3		Channel 5 G Hold			CH5 COMP
+Map	Knob 4		Channel 5 G Release			CH5 COMP
+Map	Knob 5		Channel 5 C Ratio			CH5 COMP
+Map	Knob 6		Channel 5 C Threshold			CH5 COMP
+Map	Knob 7		Channel 5 C Release			CH5 COMP
+Map	Knob 8		Channel 5 Input Gain			CH5 COMP
+
+Map	Button 1		Channel 5 C Peak			CH5 COMP
+Map	Button 2		Channel 5 C Fast Atk			CH5 COMP
+Map	Button 3		Channel 5 Filters Dyn S/C			CH5 COMP
+Map	Button 4		Channel 5 Key On			CH5 COMP
+
+Map	Button 5		Gate On			CH5 COMP
+Map	Button 6		Channel 5 G Fast Atk			CH5 COMP
+Map	Button 7		Channel 5 Expander			CH5 COMP
+// Map	Button 8		Channel 5 UNMAPPED			CH5 COMP
+
+Map	Return A Pan		Channel 5 Rotary 1			CH5 COMP
+Map	Return B Pan		Channel 5 Rotary 2			CH5 COMP
+Map	Master Cue		Channel 5 Rotary 3			CH5 COMP
+Map	Master Pan		Channel 5 Rotary 4			CH5 COMP
+
+Map	Return A Mute		Channel 5 Button 1			CH5 COMP
+Map	Return B Mute		Channel 5 Button 2			CH5 COMP
+Map	Master Button 1		Channel 5 Button 3			CH5 COMP
+Map	Master Button 2		Channel 5 Button 4			CH5 COMP
+
+Map	Tempo Nudge Forward		Channel 5 Select Next Insert FX Patch			CH5 COMP
+Map	Tempo Nudge Brake		Channel 5 Select Prev Insert FX Patch			CH5 COMP
+
+
+//Channel 6 Comp
+
+Map	Mute 1		Channel 1 Comp On			CH6 COMP
+Map	Mute 2		Channel 2 Comp On			CH6 COMP
+Map	Mute 3		Channel 3 Comp On			CH6 COMP
+Map	Mute 4		Channel 4 Comp On			CH6 COMP
+Map	Mute 5		Channel 5 Comp On			CH6 COMP
+Map	Mute 6		Channel 6 Comp On			CH6 COMP
+Map	Mute 7		Channel 7 Comp On			CH6 COMP
+Map	Mute 8		Channel 8 Comp On			CH6 COMP
+Map	Mute 9		Channel 9 Comp On			CH6 COMP
+Map	Mute 10		Channel 10 Comp On			CH6 COMP
+Map	Mute 11		Channel 11 Comp On			CH6 COMP
+Map	Mute 12		Channel 12 Comp On			CH6 COMP
+
+Map	Knob 1		Channel 6 G Range			CH6 COMP
+Map	Knob 2		Channel 6 G Threshold			CH6 COMP
+Map	Knob 3		Channel 6 G Hold			CH6 COMP
+Map	Knob 4		Channel 6 G Release			CH6 COMP
+Map	Knob 5		Channel 6 C Ratio			CH6 COMP
+Map	Knob 6		Channel 6 C Threshold			CH6 COMP
+Map	Knob 7		Channel 6 C Release			CH6 COMP
+Map	Knob 8		Channel 6 Input Gain			CH6 COMP
+
+Map	Button 1		Channel 6 C Peak			CH6 COMP
+Map	Button 2		Channel 6 C Fast Atk			CH6 COMP
+Map	Button 3		Channel 6 Filters Dyn S/C			CH6 COMP
+Map	Button 4		Channel 6 Key On			CH6 COMP
+
+Map	Button 5		Gate On			CH6 COMP
+Map	Button 6		Channel 6 G Fast Atk			CH6 COMP
+Map	Button 7		Channel 6 Expander			CH6 COMP
+// Map	Button 8		Channel 6 UNMAPPED			CH6 COMP
+
+Map	Return A Pan		Channel 6 Rotary 1			CH6 COMP
+Map	Return B Pan		Channel 6 Rotary 2			CH6 COMP
+Map	Master Cue		Channel 6 Rotary 3			CH6 COMP
+Map	Master Pan		Channel 6 Rotary 4			CH6 COMP
+
+Map	Return A Mute		Channel 6 Button 1			CH6 COMP
+Map	Return B Mute		Channel 6 Button 2			CH6 COMP
+Map	Master Button 1		Channel 6 Button 3			CH6 COMP
+Map	Master Button 2		Channel 6 Button 4			CH6 COMP
+
+Map	Tempo Nudge Forward		Channel 6 Select Next Insert FX Patch			CH6 COMP
+Map	Tempo Nudge Brake		Channel 6 Select Prev Insert FX Patch			CH6 COMP
+
+
+//Channel 7 Comp
+
+Map	Mute 1		Channel 1 Comp On			CH7 COMP
+Map	Mute 2		Channel 2 Comp On			CH7 COMP
+Map	Mute 3		Channel 3 Comp On			CH7 COMP
+Map	Mute 4		Channel 4 Comp On			CH7 COMP
+Map	Mute 5		Channel 5 Comp On			CH7 COMP
+Map	Mute 6		Channel 6 Comp On			CH7 COMP
+Map	Mute 7		Channel 7 Comp On			CH7 COMP
+Map	Mute 8		Channel 8 Comp On			CH7 COMP
+Map	Mute 9		Channel 9 Comp On			CH7 COMP
+Map	Mute 10		Channel 10 Comp On			CH7 COMP
+Map	Mute 11		Channel 11 Comp On			CH7 COMP
+Map	Mute 12		Channel 12 Comp On			CH7 COMP
+
+Map	Knob 1		Channel 7 G Range			CH7 COMP
+Map	Knob 2		Channel 7 G Threshold			CH7 COMP
+Map	Knob 3		Channel 7 G Hold			CH7 COMP
+Map	Knob 4		Channel 7 G Release			CH7 COMP
+Map	Knob 5		Channel 7 C Ratio			CH7 COMP
+Map	Knob 6		Channel 7 C Threshold			CH7 COMP
+Map	Knob 7		Channel 7 C Release			CH7 COMP
+Map	Knob 8		Channel 7 Input Gain			CH7 COMP
+
+Map	Button 1		Channel 7 C Peak			CH7 COMP
+Map	Button 2		Channel 7 C Fast Atk			CH7 COMP
+Map	Button 3		Channel 7 Filters Dyn S/C			CH7 COMP
+Map	Button 4		Channel 7 Key On			CH7 COMP
+
+Map	Button 5		Gate On			CH7 COMP
+Map	Button 6		Channel 7 G Fast Atk			CH7 COMP
+Map	Button 7		Channel 7 Expander			CH7 COMP
+// Map	Button 8		Channel 7 UNMAPPED			CH7 COMP
+
+Map	Return A Pan		Channel 7 Rotary 1			CH7 COMP
+Map	Return B Pan		Channel 7 Rotary 2			CH7 COMP
+Map	Master Cue		Channel 7 Rotary 3			CH7 COMP
+Map	Master Pan		Channel 7 Rotary 4			CH7 COMP
+
+Map	Return A Mute		Channel 7 Button 1			CH7 COMP
+Map	Return B Mute		Channel 7 Button 2			CH7 COMP
+Map	Master Button 1		Channel 7 Button 3			CH7 COMP
+Map	Master Button 2		Channel 7 Button 4			CH7 COMP
+
+Map	Tempo Nudge Forward		Channel 7 Select Next Insert FX Patch			CH7 COMP
+Map	Tempo Nudge Brake		Channel 7 Select Prev Insert FX Patch			CH7 COMP
+
+
+//Channel 8 Comp
+
+Map	Mute 1		Channel 1 Comp On			CH8 COMP
+Map	Mute 2		Channel 2 Comp On			CH8 COMP
+Map	Mute 3		Channel 3 Comp On			CH8 COMP
+Map	Mute 4		Channel 4 Comp On			CH8 COMP
+Map	Mute 5		Channel 5 Comp On			CH8 COMP
+Map	Mute 6		Channel 6 Comp On			CH8 COMP
+Map	Mute 7		Channel 7 Comp On			CH8 COMP
+Map	Mute 8		Channel 8 Comp On			CH8 COMP
+Map	Mute 9		Channel 9 Comp On			CH8 COMP
+Map	Mute 10		Channel 10 Comp On			CH8 COMP
+Map	Mute 11		Channel 11 Comp On			CH8 COMP
+Map	Mute 12		Channel 12 Comp On			CH8 COMP
+
+Map	Knob 1		Channel 8 G Range			CH8 COMP
+Map	Knob 2		Channel 8 G Threshold			CH8 COMP
+Map	Knob 3		Channel 8 G Hold			CH8 COMP
+Map	Knob 4		Channel 8 G Release			CH8 COMP
+Map	Knob 5		Channel 8 C Ratio			CH8 COMP
+Map	Knob 6		Channel 8 C Threshold			CH8 COMP
+Map	Knob 7		Channel 8 C Release			CH8 COMP
+Map	Knob 8		Channel 8 Input Gain			CH8 COMP
+
+Map	Button 1		Channel 8 C Peak			CH8 COMP
+Map	Button 2		Channel 8 C Fast Atk			CH8 COMP
+Map	Button 3		Channel 8 Filters Dyn S/C			CH8 COMP
+Map	Button 4		Channel 8 Key On			CH8 COMP
+
+Map	Button 5		Gate On			CH8 COMP
+Map	Button 6		Channel 8 G Fast Atk			CH8 COMP
+Map	Button 7		Channel 8 Expander			CH8 COMP
+// Map	Button 8		Channel 8 UNMAPPED			CH8 COMP
+
+Map	Return A Pan		Channel 8 Rotary 1			CH8 COMP
+Map	Return B Pan		Channel 8 Rotary 2			CH8 COMP
+Map	Master Cue		Channel 8 Rotary 3			CH8 COMP
+Map	Master Pan		Channel 8 Rotary 4			CH8 COMP
+
+Map	Return A Mute		Channel 8 Button 1			CH8 COMP
+Map	Return B Mute		Channel 8 Button 2			CH8 COMP
+Map	Master Button 1		Channel 8 Button 3			CH8 COMP
+Map	Master Button 2		Channel 8 Button 4			CH8 COMP
+
+Map	Tempo Nudge Forward		Channel 8 Select Next Insert FX Patch			CH8 COMP
+Map	Tempo Nudge Brake		Channel 8 Select Prev Insert FX Patch			CH8 COMP
+
+
+//Channel 9 Comp
+
+Map	Mute 1		Channel 1 Comp On			CH9 COMP
+Map	Mute 2		Channel 2 Comp On			CH9 COMP
+Map	Mute 3		Channel 3 Comp On			CH9 COMP
+Map	Mute 4		Channel 4 Comp On			CH9 COMP
+Map	Mute 5		Channel 5 Comp On			CH9 COMP
+Map	Mute 6		Channel 6 Comp On			CH9 COMP
+Map	Mute 7		Channel 7 Comp On			CH9 COMP
+Map	Mute 8		Channel 8 Comp On			CH9 COMP
+Map	Mute 9		Channel 9 Comp On			CH9 COMP
+Map	Mute 10		Channel 10 Comp On			CH9 COMP
+Map	Mute 11		Channel 11 Comp On			CH9 COMP
+Map	Mute 12		Channel 12 Comp On			CH9 COMP
+
+Map	Knob 1		Channel 9 G Range			CH9 COMP
+Map	Knob 2		Channel 9 G Threshold			CH9 COMP
+Map	Knob 3		Channel 9 G Hold			CH9 COMP
+Map	Knob 4		Channel 9 G Release			CH9 COMP
+Map	Knob 5		Channel 9 C Ratio			CH9 COMP
+Map	Knob 6		Channel 9 C Threshold			CH9 COMP
+Map	Knob 7		Channel 9 C Release			CH9 COMP
+Map	Knob 8		Channel 9 Input Gain			CH9 COMP
+
+Map	Button 1		Channel 9 C Peak			CH9 COMP
+Map	Button 2		Channel 9 C Fast Atk			CH9 COMP
+Map	Button 3		Channel 9 Filters Dyn S/C			CH9 COMP
+Map	Button 4		Channel 9 Key On			CH9 COMP
+
+Map	Button 5		Gate On			CH9 COMP
+Map	Button 6		Channel 9 G Fast Atk			CH9 COMP
+Map	Button 7		Channel 9 Expander			CH9 COMP
+// Map	Button 8		Channel 9 UNMAPPED			CH9 COMP
+
+Map	Return A Pan		Channel 9 Rotary 1			CH9 COMP
+Map	Return B Pan		Channel 9 Rotary 2			CH9 COMP
+Map	Master Cue		Channel 9 Rotary 3			CH9 COMP
+Map	Master Pan		Channel 9 Rotary 4			CH9 COMP
+
+Map	Return A Mute		Channel 9 Button 1			CH9 COMP
+Map	Return B Mute		Channel 9 Button 2			CH9 COMP
+Map	Master Button 1		Channel 9 Button 3			CH9 COMP
+Map	Master Button 2		Channel 9 Button 4			CH9 COMP
+
+Map	Tempo Nudge Forward		Channel 9 Select Next Insert FX Patch			CH9 COMP
+Map	Tempo Nudge Brake		Channel 9 Select Prev Insert FX Patch			CH9 COMP
+
+
+//Channel 10 Comp
+
+Map	Mute 1		Channel 1 Comp On			CH10 COMP
+Map	Mute 2		Channel 2 Comp On			CH10 COMP
+Map	Mute 3		Channel 3 Comp On			CH10 COMP
+Map	Mute 4		Channel 4 Comp On			CH10 COMP
+Map	Mute 5		Channel 5 Comp On			CH10 COMP
+Map	Mute 6		Channel 6 Comp On			CH10 COMP
+Map	Mute 7		Channel 7 Comp On			CH10 COMP
+Map	Mute 8		Channel 8 Comp On			CH10 COMP
+Map	Mute 9		Channel 9 Comp On			CH10 COMP
+Map	Mute 10		Channel 10 Comp On			CH10 COMP
+Map	Mute 11		Channel 11 Comp On			CH10 COMP
+Map	Mute 12		Channel 12 Comp On			CH10 COMP
+
+Map	Knob 1		Channel 10 G Range			CH10 COMP
+Map	Knob 2		Channel 10 G Threshold			CH10 COMP
+Map	Knob 3		Channel 10 G Hold			CH10 COMP
+Map	Knob 4		Channel 10 G Release			CH10 COMP
+Map	Knob 5		Channel 10 C Ratio			CH10 COMP
+Map	Knob 6		Channel 10 C Threshold			CH10 COMP
+Map	Knob 7		Channel 10 C Release			CH10 COMP
+Map	Knob 8		Channel 10 Input Gain			CH10 COMP
+
+Map	Button 1		Channel 10 C Peak			CH10 COMP
+Map	Button 2		Channel 10 C Fast Atk			CH10 COMP
+Map	Button 3		Channel 10 Filters Dyn S/C			CH10 COMP
+Map	Button 4		Channel 10 Key On			CH10 COMP
+
+Map	Button 5		Gate On			CH10 COMP
+Map	Button 6		Channel 10 G Fast Atk			CH10 COMP
+Map	Button 7		Channel 10 Expander			CH10 COMP
+// Map	Button 8		Channel 10 UNMAPPED			CH10 COMP
+
+Map	Return A Pan		Channel 10 Rotary 1			CH10 COMP
+Map	Return B Pan		Channel 10 Rotary 2			CH10 COMP
+Map	Master Cue		Channel 10 Rotary 3			CH10 COMP
+Map	Master Pan		Channel 10 Rotary 4			CH10 COMP
+
+Map	Return A Mute		Channel 10 Button 1			CH10 COMP
+Map	Return B Mute		Channel 10 Button 2			CH10 COMP
+Map	Master Button 1		Channel 10 Button 3			CH10 COMP
+Map	Master Button 2		Channel 10 Button 4			CH10 COMP
+
+Map	Tempo Nudge Forward		Channel 10 Select Next Insert FX Patch			CH10 COMP
+Map	Tempo Nudge Brake		Channel 10 Select Prev Insert FX Patch			CH10 COMP
+
+
+//Channel 11 Comp
+
+Map	Mute 1		Channel 1 Comp On			CH11 COMP
+Map	Mute 2		Channel 2 Comp On			CH11 COMP
+Map	Mute 3		Channel 3 Comp On			CH11 COMP
+Map	Mute 4		Channel 4 Comp On			CH11 COMP
+Map	Mute 5		Channel 5 Comp On			CH11 COMP
+Map	Mute 6		Channel 6 Comp On			CH11 COMP
+Map	Mute 7		Channel 7 Comp On			CH11 COMP
+Map	Mute 8		Channel 8 Comp On			CH11 COMP
+Map	Mute 9		Channel 9 Comp On			CH11 COMP
+Map	Mute 10		Channel 10 Comp On			CH11 COMP
+Map	Mute 11		Channel 11 Comp On			CH11 COMP
+Map	Mute 12		Channel 12 Comp On			CH11 COMP
+
+Map	Knob 1		Channel 11 G Range			CH11 COMP
+Map	Knob 2		Channel 11 G Threshold			CH11 COMP
+Map	Knob 3		Channel 11 G Hold			CH11 COMP
+Map	Knob 4		Channel 11 G Release			CH11 COMP
+Map	Knob 5		Channel 11 C Ratio			CH11 COMP
+Map	Knob 6		Channel 11 C Threshold			CH11 COMP
+Map	Knob 7		Channel 11 C Release			CH11 COMP
+Map	Knob 8		Channel 11 Input Gain			CH11 COMP
+
+Map	Button 1		Channel 11 C Peak			CH11 COMP
+Map	Button 2		Channel 11 C Fast Atk			CH11 COMP
+Map	Button 3		Channel 11 Filters Dyn S/C			CH11 COMP
+Map	Button 4		Channel 11 Key On			CH11 COMP
+
+Map	Button 5		Gate On			CH11 COMP
+Map	Button 6		Channel 11 G Fast Atk			CH11 COMP
+Map	Button 7		Channel 11 Expander			CH11 COMP
+// Map	Button 8		Channel 11 UNMAPPED			CH11 COMP
+
+Map	Return A Pan		Channel 11 Rotary 1			CH11 COMP
+Map	Return B Pan		Channel 11 Rotary 2			CH11 COMP
+Map	Master Cue		Channel 11 Rotary 3			CH11 COMP
+Map	Master Pan		Channel 11 Rotary 4			CH11 COMP
+
+Map	Return A Mute		Channel 11 Button 1			CH11 COMP
+Map	Return B Mute		Channel 11 Button 2			CH11 COMP
+Map	Master Button 1		Channel 11 Button 3			CH11 COMP
+Map	Master Button 2		Channel 11 Button 4			CH11 COMP
+
+Map	Tempo Nudge Forward		Channel 11 Select Next Insert FX Patch			CH11 COMP
+Map	Tempo Nudge Brake		Channel 11 Select Prev Insert FX Patch			CH11 COMP
+
+
+//Channel 12 Comp
+
+Map	Mute 1		Channel 1 Comp On			CH12 COMP
+Map	Mute 2		Channel 2 Comp On			CH12 COMP
+Map	Mute 3		Channel 3 Comp On			CH12 COMP
+Map	Mute 4		Channel 4 Comp On			CH12 COMP
+Map	Mute 5		Channel 5 Comp On			CH12 COMP
+Map	Mute 6		Channel 6 Comp On			CH12 COMP
+Map	Mute 7		Channel 7 Comp On			CH12 COMP
+Map	Mute 8		Channel 8 Comp On			CH12 COMP
+Map	Mute 9		Channel 9 Comp On			CH12 COMP
+Map	Mute 10		Channel 10 Comp On			CH12 COMP
+Map	Mute 11		Channel 11 Comp On			CH12 COMP
+Map	Mute 12		Channel 12 Comp On			CH12 COMP
+
+Map	Knob 1		Channel 12 G Range			CH12 COMP
+Map	Knob 2		Channel 12 G Threshold			CH12 COMP
+Map	Knob 3		Channel 12 G Hold			CH12 COMP
+Map	Knob 4		Channel 12 G Release			CH12 COMP
+Map	Knob 5		Channel 12 C Ratio			CH12 COMP
+Map	Knob 6		Channel 12 C Threshold			CH12 COMP
+Map	Knob 7		Channel 12 C Release			CH12 COMP
+Map	Knob 8		Channel 12 Input Gain			CH12 COMP
+
+Map	Button 1		Channel 12 C Peak			CH12 COMP
+Map	Button 2		Channel 12 C Fast Atk			CH12 COMP
+Map	Button 3		Channel 12 Filters Dyn S/C			CH12 COMP
+Map	Button 4		Channel 12 Key On			CH12 COMP
+
+Map	Button 5		Gate On			CH12 COMP
+Map	Button 6		Channel 12 G Fast Atk			CH12 COMP
+Map	Button 7		Channel 12 Expander			CH12 COMP
+// Map	Button 8		Channel 12 UNMAPPED			CH12 COMP
+
+Map	Return A Pan		Channel 12 Rotary 1			CH12 COMP
+Map	Return B Pan		Channel 12 Rotary 2			CH12 COMP
+Map	Master Cue		Channel 12 Rotary 3			CH12 COMP
+Map	Master Pan		Channel 12 Rotary 4			CH12 COMP
+
+Map	Return A Mute		Channel 12 Button 1			CH12 COMP
+Map	Return B Mute		Channel 12 Button 2			CH12 COMP
+Map	Master Button 1		Channel 12 Button 3			CH12 COMP
+Map	Master Button 2		Channel 12 Button 4			CH12 COMP
+
+Map	Tempo Nudge Forward		Channel 12 Select Next Insert FX Patch			CH12 COMP
+Map	Tempo Nudge Brake		Channel 12 Select Prev Insert FX Patch			CH12 COMP
+
+
+
+//Channel 1
+
+Map	Solo 1		Channel 1 EQ On			CH1
+Map	Solo 2		Channel 2 EQ On			CH1
+Map	Solo 3		Channel 3 EQ On			CH1
+Map	Solo 4		Channel 4 EQ On			CH1
+Map	Solo 5		Channel 5 EQ On			CH1
+Map	Solo 6		Channel 6 EQ On			CH1
+Map	Solo 7		Channel 7 EQ On			CH1
+Map	Solo 8		Channel 8 EQ On			CH1
+Map	Solo 9		Channel 9 EQ On			CH1
+Map	Solo 10		Channel 10 EQ On			CH1
+Map	Solo 11		Channel 11 EQ On			CH1
+Map	Solo 12		Channel 12 EQ On			CH1
+
+Map	Knob 1		Channel 1 LF Gain			CH1
+Map	Knob 2		Channel 1 LMF Gain			CH1
+Map	Knob 3		Channel 1 HMF Gain			CH1
+Map	Knob 4		Channel 1 HF Gain			CH1
+Map	Knob 5		Channel 1 LF Frequency			CH1
+Map	Knob 6		Channel 1 LMF Frequency			CH1
+Map	Knob 7		Channel 1 HMF Frequency			CH1
+Map	Knob 8		Channel 1 HF Frequency			CH1
+
+Map	Return A Pan		Channel 1 HPF Frequency			CH1
+Map	Return B Pan		Channel 1 LMF Q			CH1
+Map	Master Cue		Channel 1 HMF Q			CH1
+Map	Master Pan		Channel 1 LPF Frequency			CH1
+
+Map	Button 1		Channel 1 LF Bell			CH1
+Map	Button 2		Channel 1 Insert Pre			CH1
+Map	Button 3		Channel 1 Dyn Post EQ			CH1
+Map	Button 4		Channel 1 HF Bell			CH1
+Map	Button 5		Channel 1 HPF On			CH1
+Map	Button 6		Channel 1 Invert Phase			CH1
+Map	Button 7		Channel 1 EQ E Mode			CH1
+Map	Button 8		Channel 1 LPF On			CH1
+
+// Map	Return A Mute		Channel 1 C Fast Atk			CH1
+// Map	Return B Mute		Channel 9 C Peak			CH8
+// Map	Master Button 1		Channel 1 Key On			CH1
+// Map	Master Button 2		Channel 1 Filters Dyn S/C			CH1
+
+// Map	Return A		Channel 1 C Threshold			CH1
+// Map	Return B		Channel 1 C Ratio			CH1
+// Map	Master Fader		Channel 1 C Release			CH1
+
+Map	Tempo Nudge Forward		Channel 1 Select Next Insert FX Patch			CH1
+Map	Tempo Nudge Brake		Channel 1 Select Prev Insert FX Patch			CH1
+
+
+//Channel 2
+
+Map	Solo 1		Channel 1 EQ On			CH2
+Map	Solo 2		Channel 2 EQ On			CH2
+Map	Solo 3		Channel 3 EQ On			CH2
+Map	Solo 4		Channel 4 EQ On			CH2
+Map	Solo 5		Channel 5 EQ On			CH2
+Map	Solo 6		Channel 6 EQ On			CH2
+Map	Solo 7		Channel 7 EQ On			CH2
+Map	Solo 8		Channel 8 EQ On			CH2
+Map	Solo 9		Channel 9 EQ On			CH2
+Map	Solo 10		Channel 10 EQ On			CH2
+Map	Solo 11		Channel 11 EQ On			CH2
+Map	Solo 12		Channel 12 EQ On			CH2
+
+Map	Knob 1		Channel 2 LF Gain			CH2
+Map	Knob 2		Channel 2 LMF Gain			CH2
+Map	Knob 3		Channel 2 HMF Gain			CH2
+Map	Knob 4		Channel 2 HF Gain			CH2
+Map	Knob 5		Channel 2 LF Frequency			CH2
+Map	Knob 6		Channel 2 LMF Frequency			CH2
+Map	Knob 7		Channel 2 HMF Frequency			CH2
+Map	Knob 8		Channel 2 HF Frequency			CH2
+
+Map	Return A Pan		Channel 2 HPF Frequency			CH2
+Map	Return B Pan		Channel 2 LMF Q			CH2
+Map	Master Cue		Channel 2 HMF Q			CH2
+Map	Master Pan		Channel 2 LPF Frequency			CH2
+
+Map	Button 1		Channel 2 LF Bell			CH2
+Map	Button 2		Channel 2 Insert Pre			CH2
+Map	Button 3		Channel 2 Dyn Post EQ			CH2
+Map	Button 4		Channel 2 HF Bell			CH2
+Map	Button 5		Channel 2 HPF On			CH2
+Map	Button 6		Channel 2 Invert Phase			CH2
+Map	Button 7		Channel 2 EQ E Mode			CH2
+Map	Button 8		Channel 2 LPF On			CH2
+
+// Map	Return A Mute		Channel 2 C Fast Atk			CH2
+// Map	Return B Mute		Channel 9 C Peak			CH8
+// Map	Master Button 1		Channel 2 Key On			CH2
+// Map	Master Button 2		Channel 2 Filters Dyn S/C			CH2
+
+// Map	Return A		Channel 2 C Threshold			CH2
+// Map	Return B		Channel 2 C Ratio			CH2
+// Map	Master Fader		Channel 2 C Release			CH2
+
+Map	Tempo Nudge Forward		Channel 2 Select Next Insert FX Patch			CH2
+Map	Tempo Nudge Brake		Channel 2 Select Prev Insert FX Patch			CH2
+
+
+//Channel 3
+
+Map	Solo 1		Channel 1 EQ On			CH3
+Map	Solo 2		Channel 2 EQ On			CH3
+Map	Solo 3		Channel 3 EQ On			CH3
+Map	Solo 4		Channel 4 EQ On			CH3
+Map	Solo 5		Channel 5 EQ On			CH3
+Map	Solo 6		Channel 6 EQ On			CH3
+Map	Solo 7		Channel 7 EQ On			CH3
+Map	Solo 8		Channel 8 EQ On			CH3
+Map	Solo 9		Channel 9 EQ On			CH3
+Map	Solo 10		Channel 10 EQ On			CH3
+Map	Solo 11		Channel 11 EQ On			CH3
+Map	Solo 12		Channel 12 EQ On			CH3
+
+Map	Knob 1		Channel 3 LF Gain			CH3
+Map	Knob 2		Channel 3 LMF Gain			CH3
+Map	Knob 3		Channel 3 HMF Gain			CH3
+Map	Knob 4		Channel 3 HF Gain			CH3
+Map	Knob 5		Channel 3 LF Frequency			CH3
+Map	Knob 6		Channel 3 LMF Frequency			CH3
+Map	Knob 7		Channel 3 HMF Frequency			CH3
+Map	Knob 8		Channel 3 HF Frequency			CH3
+
+Map	Return A Pan		Channel 3 HPF Frequency			CH3
+Map	Return B Pan		Channel 3 LMF Q			CH3
+Map	Master Cue		Channel 3 HMF Q			CH3
+Map	Master Pan		Channel 3 LPF Frequency			CH3
+
+Map	Button 1		Channel 3 LF Bell			CH3
+Map	Button 2		Channel 3 Insert Pre			CH3
+Map	Button 3		Channel 3 Dyn Post EQ			CH3
+Map	Button 4		Channel 3 HF Bell			CH3
+Map	Button 5		Channel 3 HPF On			CH3
+Map	Button 6		Channel 3 Invert Phase			CH3
+Map	Button 7		Channel 3 EQ E Mode			CH3
+Map	Button 8		Channel 3 LPF On			CH3
+
+// Map	Return A Mute		Channel 3 C Fast Atk			CH3
+// Map	Return B Mute		Channel 9 C Peak			CH8
+// Map	Master Button 1		Channel 3 Key On			CH3
+// Map	Master Button 2		Channel 3 Filters Dyn S/C			CH3
+
+// Map	Return A		Channel 3 C Threshold			CH3
+// Map	Return B		Channel 3 C Ratio			CH3
+// Map	Master Fader		Channel 3 C Release			CH3
+
+Map	Tempo Nudge Forward		Channel 3 Select Next Insert FX Patch			CH3
+Map	Tempo Nudge Brake		Channel 3 Select Prev Insert FX Patch			CH3
+
+
+//Channel 4
+
+Map	Solo 1		Channel 1 EQ On			CH4
+Map	Solo 2		Channel 2 EQ On			CH4
+Map	Solo 3		Channel 3 EQ On			CH4
+Map	Solo 4		Channel 4 EQ On			CH4
+Map	Solo 5		Channel 5 EQ On			CH4
+Map	Solo 6		Channel 6 EQ On			CH4
+Map	Solo 7		Channel 7 EQ On			CH4
+Map	Solo 8		Channel 8 EQ On			CH4
+Map	Solo 9		Channel 9 EQ On			CH4
+Map	Solo 10		Channel 10 EQ On			CH4
+Map	Solo 11		Channel 11 EQ On			CH4
+Map	Solo 12		Channel 12 EQ On			CH4
+
+Map	Knob 1		Channel 4 LF Gain			CH4
+Map	Knob 2		Channel 4 LMF Gain			CH4
+Map	Knob 3		Channel 4 HMF Gain			CH4
+Map	Knob 4		Channel 4 HF Gain			CH4
+Map	Knob 5		Channel 4 LF Frequency			CH4
+Map	Knob 6		Channel 4 LMF Frequency			CH4
+Map	Knob 7		Channel 4 HMF Frequency			CH4
+Map	Knob 8		Channel 4 HF Frequency			CH4
+
+Map	Return A Pan		Channel 4 HPF Frequency			CH4
+Map	Return B Pan		Channel 4 LMF Q			CH4
+Map	Master Cue		Channel 4 HMF Q			CH4
+Map	Master Pan		Channel 4 LPF Frequency			CH4
+
+Map	Button 1		Channel 4 LF Bell			CH4
+Map	Button 2		Channel 4 Insert Pre			CH4
+Map	Button 3		Channel 4 Dyn Post EQ			CH4
+Map	Button 4		Channel 4 HF Bell			CH4
+Map	Button 5		Channel 4 HPF On			CH4
+Map	Button 6		Channel 4 Invert Phase			CH4
+Map	Button 7		Channel 4 EQ E Mode			CH4
+Map	Button 8		Channel 4 LPF On			CH4
+
+// Map	Return A Mute		Channel 4 C Fast Atk			CH4
+// Map	Return B Mute		Channel 9 C Peak			CH8
+// Map	Master Button 1		Channel 4 Key On			CH4
+// Map	Master Button 2		Channel 4 Filters Dyn S/C			CH4
+
+// Map	Return A		Channel 4 C Threshold			CH4
+// Map	Return B		Channel 4 C Ratio			CH4
+// Map	Master Fader		Channel 4 C Release			CH4
+
+Map	Tempo Nudge Forward		Channel 4 Select Next Insert FX Patch			CH4
+Map	Tempo Nudge Brake		Channel 4 Select Prev Insert FX Patch			CH4
+
+
+//Channel 5
+
+Map	Solo 1		Channel 1 EQ On			CH5
+Map	Solo 2		Channel 2 EQ On			CH5
+Map	Solo 3		Channel 3 EQ On			CH5
+Map	Solo 4		Channel 4 EQ On			CH5
+Map	Solo 5		Channel 5 EQ On			CH5
+Map	Solo 6		Channel 6 EQ On			CH5
+Map	Solo 7		Channel 7 EQ On			CH5
+Map	Solo 8		Channel 8 EQ On			CH5
+Map	Solo 9		Channel 9 EQ On			CH5
+Map	Solo 10		Channel 10 EQ On			CH5
+Map	Solo 11		Channel 11 EQ On			CH5
+Map	Solo 12		Channel 12 EQ On			CH5
+
+Map	Knob 1		Channel 5 LF Gain			CH5
+Map	Knob 2		Channel 5 LMF Gain			CH5
+Map	Knob 3		Channel 5 HMF Gain			CH5
+Map	Knob 4		Channel 5 HF Gain			CH5
+Map	Knob 5		Channel 5 LF Frequency			CH5
+Map	Knob 6		Channel 5 LMF Frequency			CH5
+Map	Knob 7		Channel 5 HMF Frequency			CH5
+Map	Knob 8		Channel 5 HF Frequency			CH5
+
+Map	Return A Pan		Channel 5 HPF Frequency			CH5
+Map	Return B Pan		Channel 5 LMF Q			CH5
+Map	Master Cue		Channel 5 HMF Q			CH5
+Map	Master Pan		Channel 5 LPF Frequency			CH5
+
+Map	Button 1		Channel 5 LF Bell			CH5
+Map	Button 2		Channel 5 Insert Pre			CH5
+Map	Button 3		Channel 5 Dyn Post EQ			CH5
+Map	Button 4		Channel 5 HF Bell			CH5
+Map	Button 5		Channel 5 HPF On			CH5
+Map	Button 6		Channel 5 Invert Phase			CH5
+Map	Button 7		Channel 5 EQ E Mode			CH5
+Map	Button 8		Channel 5 LPF On			CH5
+
+// Map	Return A Mute		Channel 5 C Fast Atk			CH5
+// Map	Return B Mute		Channel 9 C Peak			CH8
+// Map	Master Button 1		Channel 5 Key On			CH5
+// Map	Master Button 2		Channel 5 Filters Dyn S/C			CH5
+
+// Map	Return A		Channel 5 C Threshold			CH5
+// Map	Return B		Channel 5 C Ratio			CH5
+// Map	Master Fader		Channel 5 C Release			CH5
+
+Map	Tempo Nudge Forward		Channel 5 Select Next Insert FX Patch			CH5
+Map	Tempo Nudge Brake		Channel 5 Select Prev Insert FX Patch			CH5
+
+
+//Channel 6
+
+Map	Solo 1		Channel 1 EQ On			CH6
+Map	Solo 2		Channel 2 EQ On			CH6
+Map	Solo 3		Channel 3 EQ On			CH6
+Map	Solo 4		Channel 4 EQ On			CH6
+Map	Solo 5		Channel 5 EQ On			CH6
+Map	Solo 6		Channel 6 EQ On			CH6
+Map	Solo 7		Channel 7 EQ On			CH6
+Map	Solo 8		Channel 8 EQ On			CH6
+Map	Solo 9		Channel 9 EQ On			CH6
+Map	Solo 10		Channel 10 EQ On			CH6
+Map	Solo 11		Channel 11 EQ On			CH6
+Map	Solo 12		Channel 12 EQ On			CH6
+
+Map	Knob 1		Channel 6 LF Gain			CH6
+Map	Knob 2		Channel 6 LMF Gain			CH6
+Map	Knob 3		Channel 6 HMF Gain			CH6
+Map	Knob 4		Channel 6 HF Gain			CH6
+Map	Knob 5		Channel 6 LF Frequency			CH6
+Map	Knob 6		Channel 6 LMF Frequency			CH6
+Map	Knob 7		Channel 6 HMF Frequency			CH6
+Map	Knob 8		Channel 6 HF Frequency			CH6
+
+Map	Return A Pan		Channel 6 HPF Frequency			CH6
+Map	Return B Pan		Channel 6 LMF Q			CH6
+Map	Master Cue		Channel 6 HMF Q			CH6
+Map	Master Pan		Channel 6 LPF Frequency			CH6
+
+Map	Button 1		Channel 6 LF Bell			CH6
+Map	Button 2		Channel 6 Insert Pre			CH6
+Map	Button 3		Channel 6 Dyn Post EQ			CH6
+Map	Button 4		Channel 6 HF Bell			CH6
+Map	Button 5		Channel 6 HPF On			CH6
+Map	Button 6		Channel 6 Invert Phase			CH6
+Map	Button 7		Channel 6 EQ E Mode			CH6
+Map	Button 8		Channel 6 LPF On			CH6
+
+// Map	Return A Mute		Channel 6 C Fast Atk			CH6
+// Map	Return B Mute		Channel 9 C Peak			CH8
+// Map	Master Button 1		Channel 6 Key On			CH6
+// Map	Master Button 2		Channel 6 Filters Dyn S/C			CH6
+
+// Map	Return A		Channel 6 C Threshold			CH6
+// Map	Return B		Channel 6 C Ratio			CH6
+// Map	Master Fader		Channel 6 C Release			CH6
+
+Map	Tempo Nudge Forward		Channel 6 Select Next Insert FX Patch			CH6
+Map	Tempo Nudge Brake		Channel 6 Select Prev Insert FX Patch			CH6
+
+
+//Channel 7
+
+Map	Solo 1		Channel 1 EQ On			CH7
+Map	Solo 2		Channel 2 EQ On			CH7
+Map	Solo 3		Channel 3 EQ On			CH7
+Map	Solo 4		Channel 4 EQ On			CH7
+Map	Solo 5		Channel 5 EQ On			CH7
+Map	Solo 6		Channel 6 EQ On			CH7
+Map	Solo 7		Channel 7 EQ On			CH7
+Map	Solo 8		Channel 8 EQ On			CH7
+Map	Solo 9		Channel 9 EQ On			CH7
+Map	Solo 10		Channel 10 EQ On			CH7
+Map	Solo 11		Channel 11 EQ On			CH7
+Map	Solo 12		Channel 12 EQ On			CH7
+
+Map	Knob 1		Channel 7 LF Gain			CH7
+Map	Knob 2		Channel 7 LMF Gain			CH7
+Map	Knob 3		Channel 7 HMF Gain			CH7
+Map	Knob 4		Channel 7 HF Gain			CH7
+Map	Knob 5		Channel 7 LF Frequency			CH7
+Map	Knob 6		Channel 7 LMF Frequency			CH7
+Map	Knob 7		Channel 7 HMF Frequency			CH7
+Map	Knob 8		Channel 7 HF Frequency			CH7
+
+Map	Return A Pan		Channel 7 HPF Frequency			CH7
+Map	Return B Pan		Channel 7 LMF Q			CH7
+Map	Master Cue		Channel 7 HMF Q			CH7
+Map	Master Pan		Channel 7 LPF Frequency			CH7
+
+Map	Button 1		Channel 7 LF Bell			CH7
+Map	Button 2		Channel 7 Insert Pre			CH7
+Map	Button 3		Channel 7 Dyn Post EQ			CH7
+Map	Button 4		Channel 7 HF Bell			CH7
+Map	Button 5		Channel 7 HPF On			CH7
+Map	Button 6		Channel 7 Invert Phase			CH7
+Map	Button 7		Channel 7 EQ E Mode			CH7
+Map	Button 8		Channel 7 LPF On			CH7
+
+// Map	Return A Mute		Channel 7 C Fast Atk			CH7
+// Map	Return B Mute		Channel 9 C Peak			CH8
+// Map	Master Button 1		Channel 7 Key On			CH7
+// Map	Master Button 2		Channel 7 Filters Dyn S/C			CH7
+
+// Map	Return A		Channel 7 C Threshold			CH7
+// Map	Return B		Channel 7 C Ratio			CH7
+// Map	Master Fader		Channel 7 C Release			CH7
+
+Map	Tempo Nudge Forward		Channel 7 Select Next Insert FX Patch			CH7
+Map	Tempo Nudge Brake		Channel 7 Select Prev Insert FX Patch			CH7
+
+
+//Channel 8
+
+Map	Solo 1		Channel 1 EQ On			CH8
+Map	Solo 2		Channel 2 EQ On			CH8
+Map	Solo 3		Channel 3 EQ On			CH8
+Map	Solo 4		Channel 4 EQ On			CH8
+Map	Solo 5		Channel 5 EQ On			CH8
+Map	Solo 6		Channel 6 EQ On			CH8
+Map	Solo 7		Channel 7 EQ On			CH8
+Map	Solo 8		Channel 8 EQ On			CH8
+Map	Solo 9		Channel 9 EQ On			CH8
+Map	Solo 10		Channel 10 EQ On			CH8
+Map	Solo 11		Channel 11 EQ On			CH8
+Map	Solo 12		Channel 12 EQ On			CH8
+
+Map	Knob 1		Channel 8 LF Gain			CH8
+Map	Knob 2		Channel 8 LMF Gain			CH8
+Map	Knob 3		Channel 8 HMF Gain			CH8
+Map	Knob 4		Channel 8 HF Gain			CH8
+Map	Knob 5		Channel 8 LF Frequency			CH8
+Map	Knob 6		Channel 8 LMF Frequency			CH8
+Map	Knob 7		Channel 8 HMF Frequency			CH8
+Map	Knob 8		Channel 8 HF Frequency			CH8
+
+Map	Return A Pan		Channel 8 HPF Frequency			CH8
+Map	Return B Pan		Channel 8 LMF Q			CH8
+Map	Master Cue		Channel 8 HMF Q			CH8
+Map	Master Pan		Channel 8 LPF Frequency			CH8
+
+Map	Button 1		Channel 8 LF Bell			CH8
+Map	Button 2		Channel 8 Insert Pre			CH8
+Map	Button 3		Channel 8 Dyn Post EQ			CH8
+Map	Button 4		Channel 8 HF Bell			CH8
+Map	Button 5		Channel 8 HPF On			CH8
+Map	Button 6		Channel 8 Invert Phase			CH8
+Map	Button 7		Channel 8 EQ E Mode			CH8
+Map	Button 8		Channel 8 LPF On			CH8
+
+// Map	Return A Mute		Channel 8 C Fast Atk			CH8
+// Map	Return B Mute		Channel 8 C Peak			CH8
+// Map	Master Button 1		Channel 8 Key On			CH8
+// Map	Master Button 2		Channel 8 Filters Dyn S/C			CH8
+
+// Map	Return A		Channel 8 C Threshold			CH8
+// Map	Return B		Channel 8 C Ratio			CH8
+// Map	Master Fader		Channel 8 C Release			CH8
+
+Map	Tempo Nudge Forward		Channel 8 Select Next Insert FX Patch			CH8
+Map	Tempo Nudge Brake		Channel 8 Select Prev Insert FX Patch			CH8
+
+
+//Channel 9
+
+Map	Solo 1		Channel 1 EQ On			CH9
+Map	Solo 2		Channel 2 EQ On			CH9
+Map	Solo 3		Channel 3 EQ On			CH9
+Map	Solo 4		Channel 4 EQ On			CH9
+Map	Solo 5		Channel 5 EQ On			CH9
+Map	Solo 6		Channel 6 EQ On			CH9
+Map	Solo 7		Channel 7 EQ On			CH9
+Map	Solo 8		Channel 8 EQ On			CH9
+Map	Solo 9		Channel 9 EQ On			CH9
+Map	Solo 10		Channel 10 EQ On			CH9
+Map	Solo 11		Channel 11 EQ On			CH9
+Map	Solo 12		Channel 12 EQ On			CH9
+
+Map	Knob 1		Channel 9 LF Gain			CH9
+Map	Knob 2		Channel 9 LMF Gain			CH9
+Map	Knob 3		Channel 9 HMF Gain			CH9
+Map	Knob 4		Channel 9 HF Gain			CH9
+Map	Knob 5		Channel 9 LF Frequency			CH9
+Map	Knob 6		Channel 9 LMF Frequency			CH9
+Map	Knob 7		Channel 9 HMF Frequency			CH9
+Map	Knob 8		Channel 9 HF Frequency			CH9
+
+Map	Return A Pan		Channel 9 HPF Frequency			CH9
+Map	Return B Pan		Channel 9 LMF Q			CH9
+Map	Master Cue		Channel 9 HMF Q			CH9
+Map	Master Pan		Channel 9 LPF Frequency			CH9
+
+Map	Button 1		Channel 9 LF Bell			CH9
+Map	Button 2		Channel 9 Insert Pre			CH9
+Map	Button 3		Channel 9 Dyn Post EQ			CH9
+Map	Button 4		Channel 9 HF Bell			CH9
+Map	Button 5		Channel 9 HPF On			CH9
+Map	Button 6		Channel 9 Invert Phase			CH9
+Map	Button 7		Channel 9 EQ E Mode			CH9
+Map	Button 8		Channel 9 LPF On			CH9
+
+// Map	Return A Mute		Channel 9 C Fast Atk			CH9
+// Map	Return B Mute		Channel 9 C Peak			CH8
+// Map	Master Button 1		Channel 9 Key On			CH9
+// Map	Master Button 2		Channel 9 Filters Dyn S/C			CH9
+
+// Map	Return A		Channel 9 C Threshold			CH9
+// Map	Return B		Channel 9 C Ratio			CH9
+// Map	Master Fader		Channel 9 C Release			CH9
+
+Map	Tempo Nudge Forward		Channel 9 Select Next Insert FX Patch			CH9
+Map	Tempo Nudge Brake		Channel 9 Select Prev Insert FX Patch			CH9
+
+
+//Channel 10
+
+Map	Solo 1		Channel 1 EQ On			CH10
+Map	Solo 2		Channel 2 EQ On			CH10
+Map	Solo 3		Channel 3 EQ On			CH10
+Map	Solo 4		Channel 4 EQ On			CH10
+Map	Solo 5		Channel 5 EQ On			CH10
+Map	Solo 6		Channel 6 EQ On			CH10
+Map	Solo 7		Channel 7 EQ On			CH10
+Map	Solo 8		Channel 8 EQ On			CH10
+Map	Solo 9		Channel 9 EQ On			CH10
+Map	Solo 10		Channel 10 EQ On			CH10
+Map	Solo 11		Channel 11 EQ On			CH10
+Map	Solo 12		Channel 12 EQ On			CH10
+
+Map	Knob 1		Channel 10 LF Gain			CH10
+Map	Knob 2		Channel 10 LMF Gain			CH10
+Map	Knob 3		Channel 10 HMF Gain			CH10
+Map	Knob 4		Channel 10 HF Gain			CH10
+Map	Knob 5		Channel 10 LF Frequency			CH10
+Map	Knob 6		Channel 10 LMF Frequency			CH10
+Map	Knob 7		Channel 10 HMF Frequency			CH10
+Map	Knob 8		Channel 10 HF Frequency			CH10
+
+Map	Return A Pan		Channel 10 HPF Frequency			CH10
+Map	Return B Pan		Channel 10 LMF Q			CH10
+Map	Master Cue		Channel 10 HMF Q			CH10
+Map	Master Pan		Channel 10 LPF Frequency			CH10
+
+Map	Button 1		Channel 10 LF Bell			CH10
+Map	Button 2		Channel 10 Insert Pre			CH10
+Map	Button 3		Channel 10 Dyn Post EQ			CH10
+Map	Button 4		Channel 10 HF Bell			CH10
+Map	Button 5		Channel 10 HPF On			CH10
+Map	Button 6		Channel 10 Invert Phase			CH10
+Map	Button 7		Channel 10 EQ E Mode			CH10
+Map	Button 8		Channel 10 LPF On			CH10
+
+// Map	Return A Mute		Channel 10 C Fast Atk			CH10
+// Map	Return B Mute		Channel 9 C Peak			CH8
+// Map	Master Button 1		Channel 10 Key On			CH10
+// Map	Master Button 2		Channel 10 Filters Dyn S/C			CH10
+
+// Map	Return A		Channel 10 C Threshold			CH10
+// Map	Return B		Channel 10 C Ratio			CH10
+// Map	Master Fader		Channel 10 C Release			CH10
+
+Map	Tempo Nudge Forward		Channel 10 Select Next Insert FX Patch			CH10
+Map	Tempo Nudge Brake		Channel 10 Select Prev Insert FX Patch			CH10
+
+
+//Channel 11
+
+Map	Solo 1		Channel 1 EQ On			CH11
+Map	Solo 2		Channel 2 EQ On			CH11
+Map	Solo 3		Channel 3 EQ On			CH11
+Map	Solo 4		Channel 4 EQ On			CH11
+Map	Solo 5		Channel 5 EQ On			CH11
+Map	Solo 6		Channel 6 EQ On			CH11
+Map	Solo 7		Channel 7 EQ On			CH11
+Map	Solo 8		Channel 8 EQ On			CH11
+Map	Solo 9		Channel 9 EQ On			CH11
+Map	Solo 10		Channel 10 EQ On			CH11
+Map	Solo 11		Channel 11 EQ On			CH11
+Map	Solo 12		Channel 12 EQ On			CH11
+
+Map	Knob 1		Channel 11 LF Gain			CH11
+Map	Knob 2		Channel 11 LMF Gain			CH11
+Map	Knob 3		Channel 11 HMF Gain			CH11
+Map	Knob 4		Channel 11 HF Gain			CH11
+Map	Knob 5		Channel 11 LF Frequency			CH11
+Map	Knob 6		Channel 11 LMF Frequency			CH11
+Map	Knob 7		Channel 11 HMF Frequency			CH11
+Map	Knob 8		Channel 11 HF Frequency			CH11
+
+Map	Return A Pan		Channel 11 HPF Frequency			CH11
+Map	Return B Pan		Channel 11 LMF Q			CH11
+Map	Master Cue		Channel 11 HMF Q			CH11
+Map	Master Pan		Channel 11 LPF Frequency			CH11
+
+Map	Button 1		Channel 11 LF Bell			CH11
+Map	Button 2		Channel 11 Insert Pre			CH11
+Map	Button 3		Channel 11 Dyn Post EQ			CH11
+Map	Button 4		Channel 11 HF Bell			CH11
+Map	Button 5		Channel 11 HPF On			CH11
+Map	Button 6		Channel 11 Invert Phase			CH11
+Map	Button 7		Channel 11 EQ E Mode			CH11
+Map	Button 8		Channel 11 LPF On			CH11
+
+// Map	Return A Mute		Channel 11 C Fast Atk			CH11
+// Map	Return B Mute		Channel 9 C Peak			CH8
+// Map	Master Button 1		Channel 11 Key On			CH11
+// Map	Master Button 2		Channel 11 Filters Dyn S/C			CH11
+
+// Map	Return A		Channel 11 C Threshold			CH11
+// Map	Return B		Channel 11 C Ratio			CH11
+// Map	Master Fader		Channel 11 C Release			CH11
+
+Map	Tempo Nudge Forward		Channel 11 Select Next Insert FX Patch			CH11
+Map	Tempo Nudge Brake		Channel 11 Select Prev Insert FX Patch			CH11
+
+
+//Channel 12
+
+Map	Solo 1		Channel 1 EQ On			CH12
+Map	Solo 2		Channel 2 EQ On			CH12
+Map	Solo 3		Channel 3 EQ On			CH12
+Map	Solo 4		Channel 4 EQ On			CH12
+Map	Solo 5		Channel 5 EQ On			CH12
+Map	Solo 6		Channel 6 EQ On			CH12
+Map	Solo 7		Channel 7 EQ On			CH12
+Map	Solo 8		Channel 8 EQ On			CH12
+Map	Solo 9		Channel 9 EQ On			CH12
+Map	Solo 10		Channel 10 EQ On			CH12
+Map	Solo 11		Channel 11 EQ On			CH12
+Map	Solo 12		Channel 12 EQ On			CH12
+
+Map	Knob 1		Channel 12 LF Gain			CH12
+Map	Knob 2		Channel 12 LMF Gain			CH12
+Map	Knob 3		Channel 12 HMF Gain			CH12
+Map	Knob 4		Channel 12 HF Gain			CH12
+Map	Knob 5		Channel 12 LF Frequency			CH12
+Map	Knob 6		Channel 12 LMF Frequency			CH12
+Map	Knob 7		Channel 12 HMF Frequency			CH12
+Map	Knob 8		Channel 12 HF Frequency			CH12
+
+Map	Return A Pan		Channel 12 HPF Frequency			CH12
+Map	Return B Pan		Channel 12 LMF Q			CH12
+Map	Master Cue		Channel 12 HMF Q			CH12
+Map	Master Pan		Channel 12 LPF Frequency			CH12
+
+Map	Button 1		Channel 12 LF Bell			CH12
+Map	Button 2		Channel 12 Insert Pre			CH12
+Map	Button 3		Channel 12 Dyn Post EQ			CH12
+Map	Button 4		Channel 12 HF Bell			CH12
+Map	Button 5		Channel 12 HPF On			CH12
+Map	Button 6		Channel 12 Invert Phase			CH12
+Map	Button 7		Channel 12 EQ E Mode			CH12
+Map	Button 8		Channel 12 LPF On			CH12
+
+// Map	Return A Mute		Channel 12 C Fast Atk			CH12
+// Map	Return B Mute		Channel 9 C Peak			CH8
+// Map	Master Button 1		Channel 12 Key On			CH12
+// Map	Master Button 2		Channel 12 Filters Dyn S/C			CH12
+
+// Map	Return A		Channel 12 C Threshold			CH12
+// Map	Return B		Channel 12 C Ratio			CH12
+// Map	Master Fader		Channel 12 C Release			CH12
+
+Map	Tempo Nudge Forward		Channel 12 Select Next Insert FX Patch			CH12
+Map	Tempo Nudge Brake		Channel 12 Select Prev Insert FX Patch			CH12
+
+
+
+
+// NON-GROUP REMOTABLES
+
+
+//Map	Tempo		Master Level
+Map	Tempo Fine		Ctrl Room Level
+Map	Scene Left		Previous Remote Base Channel
+Map	Scene Right		Next Remote Base Channel
+
+Map	Loop In		All Mutes Off
+Map	Loop Out		All Solo Off
+Map	Loop On		Dim -20dB
+
+
+Map	Fader 1		Channel 1 Level
+Map	Fader 2		Channel 2 Level
+Map	Fader 3		Channel 3 Level
+Map	Fader 4		Channel 4 Level
+Map	Fader 5		Channel 5 Level
+Map	Fader 6		Channel 6 Level
+Map	Fader 7		Channel 7 Level
+Map	Fader 8		Channel 8 Level
+Map	Fader 9		Channel 9 Level
+Map	Fader 10		Channel 10 Level
+Map	Fader 11		Channel 11 Level
+Map	Fader 12		Channel 12 Level
+
+// Map	Send A 1		Channel 1 Rotary 1
+// Map	Send A 2		Channel 2 Rotary 1
+// Map	Send A 3		Channel 3 Rotary 1
+// Map	Send A 4		Channel 4 Rotary 1
+// Map	Send A 5		Channel 5 Rotary 1
+// Map	Send A 6		Channel 6 Rotary 1
+// Map	Send A 7		Channel 7 Rotary 1
+// Map	Send A 8		Channel 8 Rotary 1
+// Map	Send A 9		Channel 9 Rotary 1
+// Map	Send A 10		Channel 10 Rotary 1
+// Map	Send A 11		Channel 11 Rotary 1
+// Map	Send A 12		Channel 12 Rotary 1
+
+
+Map	EQ Hi 1		Channel 1 FX1 Send Level
+Map	EQ Hi 2		Channel 2 FX1 Send Level
+Map	EQ Hi 3		Channel 3 FX1 Send Level
+Map	EQ Hi 4		Channel 4 FX1 Send Level
+Map	EQ Hi 5		Channel 5 FX1 Send Level
+Map	EQ Hi 6		Channel 6 FX1 Send Level
+Map	EQ Hi 7		Channel 7 FX1 Send Level
+Map	EQ Hi 8		Channel 8 FX1 Send Level
+Map	EQ Hi 9		Channel 9 FX1 Send Level
+Map	EQ Hi 10		Channel 10 FX1 Send Level
+Map	EQ Hi 11		Channel 11 FX1 Send Level
+Map	EQ Hi 12		Channel 12 FX1 Send Level
+
+Map	EQ Mid 1		Channel 1 FX2 Send Level
+Map	EQ Mid 2		Channel 2 FX2 Send Level
+Map	EQ Mid 3		Channel 3 FX2 Send Level
+Map	EQ Mid 4		Channel 4 FX2 Send Level
+Map	EQ Mid 5		Channel 5 FX2 Send Level
+Map	EQ Mid 6		Channel 6 FX2 Send Level
+Map	EQ Mid 7		Channel 7 FX2 Send Level
+Map	EQ Mid 8		Channel 8 FX2 Send Level
+Map	EQ Mid 9		Channel 9 FX2 Send Level
+Map	EQ Mid 10		Channel 10 FX2 Send Level
+Map	EQ Mid 11		Channel 11 FX2 Send Level
+Map	EQ Mid 12		Channel 12 FX2 Send Level
+
+Map	EQ Low 1		Channel 1 FX3 Send Level
+Map	EQ Low 2		Channel 2 FX3 Send Level
+Map	EQ Low 3		Channel 3 FX3 Send Level
+Map	EQ Low 4		Channel 4 FX3 Send Level
+Map	EQ Low 5		Channel 5 FX3 Send Level
+Map	EQ Low 6		Channel 6 FX3 Send Level
+Map	EQ Low 7		Channel 7 FX3 Send Level
+Map	EQ Low 8		Channel 8 FX3 Send Level
+Map	EQ Low 9		Channel 9 FX3 Send Level
+Map	EQ Low 10		Channel 10 FX3 Send Level
+Map	EQ Low 11		Channel 11 FX3 Send Level
+Map	EQ Low 12		Channel 12 FX3 Send Level
+
+Map	Pan 1		Channel 1 FX4 Send Level
+Map	Pan 2		Channel 2 FX4 Send Level
+Map	Pan 3		Channel 3 FX4 Send Level
+Map	Pan 4		Channel 4 FX4 Send Level
+Map	Pan 5		Channel 5 FX4 Send Level
+Map	Pan 6		Channel 6 FX4 Send Level
+Map	Pan 7		Channel 7 FX4 Send Level
+Map	Pan 8		Channel 8 FX4 Send Level
+Map	Pan 9		Channel 9 FX4 Send Level
+Map	Pan 10		Channel 10 FX4 Send Level
+Map	Pan 11		Channel 11 FX4 Send Level
+Map	Pan 12		Channel 12 FX4 Send Level
+
+Map	Send B 1		Channel 1 FX5 Send Level
+Map	Send B 2		Channel 2 FX5 Send Level
+Map	Send B 3		Channel 3 FX5 Send Level
+Map	Send B 4		Channel 4 FX5 Send Level
+Map	Send B 5		Channel 5 FX5 Send Level
+Map	Send B 6		Channel 6 FX5 Send Level
+Map	Send B 7		Channel 7 FX5 Send Level
+Map	Send B 8		Channel 8 FX5 Send Level
+Map	Send B 9		Channel 9 FX5 Send Level
+Map	Send B 10		Channel 10 FX5 Send Level
+Map	Send B 11		Channel 11 FX5 Send Level
+Map	Send B 12		Channel 12 FX5 Send Level
+
+// Map	Resonance 1		Channel 1 Rotary 2
+// Map	Resonance 2		Channel 2 Rotary 2
+// Map	Resonance 3		Channel 3 Rotary 2
+// Map	Resonance 4		Channel 4 Rotary 2
+// Map	Resonance 5		Channel 5 Rotary 2
+// Map	Resonance 6		Channel 6 Rotary 2
+// Map	Resonance 7		Channel 7 Rotary 2
+// Map	Resonance 8		Channel 8 Rotary 2
+// Map	Resonance 9		Channel 9 Rotary 2
+// Map	Resonance 10		Channel 10 Rotary 2
+// Map	Resonance 11		Channel 11 Rotary 2
+// Map	Resonance 12		Channel 12 Rotary 2
+
+Map	Frequency 1		Channel 1 Pan
+Map	Frequency 2		Channel 2 Pan
+Map	Frequency 3		Channel 3 Pan
+Map	Frequency 4		Channel 4 Pan
+Map	Frequency 5		Channel 5 Pan
+Map	Frequency 6		Channel 6 Pan
+Map	Frequency 7		Channel 7 Pan
+Map	Frequency 8		Channel 8 Pan
+Map	Frequency 9		Channel 9 Pan
+Map	Frequency 10		Channel 10 Pan
+Map	Frequency 11		Channel 11 Pan
+Map	Frequency 12		Channel 12 Pan
+
+Map	CF Assign 1		Channel 1 Solo
+Map	CF Assign 2		Channel 2 Solo
+Map	CF Assign 3		Channel 3 Solo
+Map	CF Assign 4		Channel 4 Solo
+Map	CF Assign 5		Channel 5 Solo
+Map	CF Assign 6		Channel 6 Solo
+Map	CF Assign 7		Channel 7 Solo
+Map	CF Assign 8		Channel 8 Solo
+Map	CF Assign 9		Channel 9 Solo
+Map	CF Assign 10		Channel 10 Solo
+Map	CF Assign 11		Channel 11 Solo
+Map	CF Assign 12		Channel 12 Solo
+
+Map	Play 1		Channel 1 To Insert FX Peak Meter
+Map	Play 2		Channel 2 To Insert FX Peak Meter
+Map	Play 3		Channel 3 To Insert FX Peak Meter
+Map	Play 4		Channel 4 To Insert FX Peak Meter
+Map	Play 5		Channel 5 To Insert FX Peak Meter
+Map	Play 6		Channel 6 To Insert FX Peak Meter
+Map	Play 7		Channel 7 To Insert FX Peak Meter
+Map	Play 8		Channel 8 To Insert FX Peak Meter
+Map	Play 9		Channel 9 To Insert FX Peak Meter
+Map	Play 10		Channel 10 To Insert FX Peak Meter
+Map	Play 11		Channel 11 To Insert FX Peak Meter
+Map	Play 12		Channel 12 To Insert FX Peak Meter
+
+Map	Stop 1		Channel 1 Mute
+Map	Stop 2		Channel 2 Mute
+Map	Stop 3		Channel 3 Mute
+Map	Stop 4		Channel 4 Mute
+Map	Stop 5		Channel 5 Mute
+Map	Stop 6		Channel 6 Mute
+Map	Stop 7		Channel 7 Mute
+Map	Stop 8		Channel 8 Mute
+Map	Stop 9		Channel 9 Mute
+Map	Stop 10		Channel 10 Mute
+Map	Stop 11		Channel 11 Mute
+Map	Stop 12		Channel 12 Mute
+
+Map	Low Kill 1		Channel 1 FX3 Send On
+Map	Low Kill 2		Channel 2 FX3 Send On
+Map	Low Kill 3		Channel 3 FX3 Send On
+Map	Low Kill 4		Channel 4 FX3 Send On
+Map	Low Kill 5		Channel 5 FX3 Send On
+Map	Low Kill 6		Channel 6 FX3 Send On
+Map	Low Kill 7		Channel 7 FX3 Send On
+Map	Low Kill 8		Channel 8 FX3 Send On
+Map	Low Kill 9		Channel 9 FX3 Send On
+Map	Low Kill 10		Channel 10 FX3 Send On
+Map	Low Kill 11		Channel 11 FX3 Send On
+Map	Low Kill 12		Channel 12 FX3 Send On
+
+Map	Mid Kill 1		Channel 1 FX2 Send On
+Map	Mid Kill 2		Channel 2 FX2 Send On
+Map	Mid Kill 3		Channel 3 FX2 Send On
+Map	Mid Kill 4		Channel 4 FX2 Send On
+Map	Mid Kill 5		Channel 5 FX2 Send On
+Map	Mid Kill 6		Channel 6 FX2 Send On
+Map	Mid Kill 7		Channel 7 FX2 Send On
+Map	Mid Kill 8		Channel 8 FX2 Send On
+Map	Mid Kill 9		Channel 9 FX2 Send On
+Map	Mid Kill 10		Channel 10 FX2 Send On
+Map	Mid Kill 11		Channel 11 FX2 Send On
+Map	Mid Kill 12		Channel 12 FX2 Send On
+
+Map	Hi Kill 1		Channel 1 FX1 Send On
+Map	Hi Kill 2		Channel 2 FX1 Send On
+Map	Hi Kill 3		Channel 3 FX1 Send On
+Map	Hi Kill 4		Channel 4 FX1 Send On
+Map	Hi Kill 5		Channel 5 FX1 Send On
+Map	Hi Kill 6		Channel 6 FX1 Send On
+Map	Hi Kill 7		Channel 7 FX1 Send On
+Map	Hi Kill 8		Channel 8 FX1 Send On
+Map	Hi Kill 9		Channel 9 FX1 Send On
+Map	Hi Kill 10		Channel 10 FX1 Send On
+Map	Hi Kill 11		Channel 11 FX1 Send On
+Map	Hi Kill 12		Channel 12 FX1 Send On
