@@ -45,6 +45,10 @@ Known quirk: Clip 11 selects channel 10's Dynamics page (the map has `CH10 COMP`
 
 On macOS the Remote folder is `~/Library/Application Support/Propellerhead Software/Remote/`; on Windows it's `%APPDATA%\Propellerhead Software\Remote\`.
 
+## Discussion
+
+ReasonTalk thread: https://forum.reasontalk.com/viewtopic.php?t=7510032
+
 ## Licence
 
 MIT — see `LICENSE`.
